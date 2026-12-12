@@ -6,7 +6,7 @@ This is a statically generated list of all tools available in the diShine toolki
 
 | Metric | Value |
 |--------|-------|
-| **Total tools** | 426 |
+| **Total tools** | 427 |
 | **Categories** | 21 |
 | **Subcategories** | 63 |
 | **Agency picks** | 11 |
@@ -14,7 +14,7 @@ This is a statically generated list of all tools available in the diShine toolki
 | **Free** | 89 |
 | **Freemium** | 92 |
 | **Open Source** | 106 |
-| **Paid** | 139 |
+| **Paid** | 140 |
 
 ---
 
@@ -470,6 +470,7 @@ This is a statically generated list of all tools available in the diShine toolki
 | Tool | Philosophy | Curve | Description & Metadata |
 |------|------------|-------|------------------------|
 | **[Asana](https://asana.com)** | Free/Freemium | Medium | Team project management<br>*Tags: #Project Management, #Productivity* |
+| **[AgencyOps](https://launchautomation.ai/ai-command-center/agencyops)** | Paid | Medium | Custom agency command center for scope decisions, delivery handoffs, launch checks and capacity forecasts<br>*Tags: #Project Management, #Agency Operations, #Workflow Automation* |
 | **[Linear](https://linear.app)** | Free/Freemium | Medium | Fast, developer-focused project management<br>*Tags: #DevTools* |
 | **[Notion](https://notion.so)** | Free/Freemium | Medium | All-in-one workspace (docs, tasks, wikis)<br>*Tags: #Productivity, #Documentation* |
 | **[ClickUp](https://clickup.com)** | Free/Freemium | Medium | Feature-rich project management<br>*Tags: #Project Management, #Productivity* |
