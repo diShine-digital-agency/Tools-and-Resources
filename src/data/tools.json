@@ -4788,6 +4788,25 @@
     "pricing": "freemium"
   },
   {
+    "name": "AgencyOps",
+    "url": "https://launchautomation.ai/ai-command-center/agencyops",
+    "category": "Project Management & Collaboration",
+    "subCategory": "Project Management",
+    "type": "[$]",
+    "description": "Custom agency command center for scope decisions, delivery handoffs, launch checks and capacity forecasts",
+    "learningCurve": "Medium",
+    "agencyPick": false,
+    "alternativeTo": "",
+    "isFree": false,
+    "isOpenSource": false,
+    "tags": [
+      "Project Management",
+      "Agency Operations",
+      "Workflow Automation"
+    ],
+    "pricing": "paid"
+  },
+  {
     "name": "Linear",
     "url": "https://linear.app",
     "category": "Project Management & Collaboration",
