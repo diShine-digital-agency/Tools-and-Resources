@@ -7504,5 +7504,24 @@
       "Productivity"
     ],
     "pricing": "paid"
+  },
+  {
+    "name": "TrustConsent",
+    "url": "https://www.trustcomponent.com/en/products/consent",
+    "category": "Privacy, Compliance & Security",
+    "subCategory": "Consent & Cookie Management",
+    "type": "[F]",
+    "description": "EU-hosted cookie banners, script blocking, website scans and consent records. Free for one site and 5,000 banner views/month.",
+    "learningCurve": "Medium",
+    "agencyPick": false,
+    "alternativeTo": "",
+    "isFree": true,
+    "isOpenSource": false,
+    "tags": [
+      "Privacy",
+      "Consent",
+      "Cookie Management"
+    ],
+    "pricing": "freemium"
   }
 ]
